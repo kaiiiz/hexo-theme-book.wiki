@@ -1,14 +1,6 @@
 ```yml
-home_page: home # filename under source/_posts/
-menu:
-  - name:
-    link: 
-    groupof:
-    - name:
-      link:
-      groupof:
-      - name:
-        link:
+home_page: home.md # filename under /source/_posts/
+menu_page: menu.md # filename under /source/_posts/
 
 lightgallery: false
 disqus_shortname: 
@@ -16,54 +8,21 @@ disqus_shortname:
 
 ## Home page
 
-This option specified the page you want to render in home page (home page is the `url` specified in `_config.yml`)
+This option specified the contents you want to render in home page (home page is the `url` specified in `_config.yml`)
 
-The constraint of this option is that the post must located in `source/_post/`
+The constraint of this option is that the post **must located in** `source/_post/`
 
-For instance, you want to render `source/_post/dir/post.md` in your home page, you must specified `dir/post` in this option
+For instance, if you want to render `source/_post/home.md` in home page, you must specified `home.md` in this option
 
 ## Sidebar menu
 
-The markup:
+This option specified the contents you want to render in sidebar menu
 
-```yml
-menu:
-  - name:
-    link: 
-    groupof:
-    - name:
-      link:
-      groupof:
-```
+The constraint of this option is that the post **must located in** `source/_post/`
 
-### name
+For instance, if you want to render `source/_post/menu.md` in sidebar menu, you must specified `menu.md` in this option
 
-Name of the entry
-
-### link
-
-The `link` must follow the rule of the `permalink` your specified in `_config.yml`, for convenient, I modified the entry to:
-
-```yml
-permalink: :title/
-```
-
-It's said that the permalink only contains the `filename` of post.
-
-Or you can just put an url in `link`.
-
-For instance, if I try to put a link: `source/_post/dir/post.md` in sidebar, I have 2 options:
-
-1. `dir/post`
-2. `https://{your_site}/dir/post`
-
-> `link` is **optional**, you can leave it empty or just remove it if you don't want to link any page.
-
-### Groupof
-
-If you want to group some entries, use `groupof` and follow the markup above.
-
-The rule inside `grouopf` is same as outside (use `name, link, groupof`), you can also nested several groups.
+Here is the example in hexo-theme-book-demo: [/source/_posts/menu.md](https://raw.githubusercontent.com/kaiiiz/hexo-theme-book-demo/master/source/_posts/menu.md)
 
 ## Lightgallery
 
