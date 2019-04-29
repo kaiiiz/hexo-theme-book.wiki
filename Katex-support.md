@@ -6,7 +6,7 @@ First, install @iktakahiro/markdown-it-katex
 npm install @iktakahiro/markdown-it-katex
 ```
 
-Edit your site's config.yml
+Edit your site's `config.yml`
 
 ```
 markdown:
