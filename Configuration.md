@@ -14,14 +14,6 @@ lightgallery: false
 disqus_shortname: 
 ```
 
-## Preparation
-
-For smoothly updating, I recommand to create a config file named `book.yml` in `/source/_data` folder (If it doesn't exist, create one)
-
-> Notice: source folder is under your hexo work directory, not the theme one!
-
-Copy the contents of `/themes/book/_config.yml` to `/source/_data/book.yml`. Now you can configure it by yourself and you can update theme smoothly.
-
 ## Home page
 
 This option specified the page you want to render in home page (home page is the `url` specified in `_config.yml`)
