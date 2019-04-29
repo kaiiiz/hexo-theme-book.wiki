@@ -5,7 +5,7 @@ For better render quality, I suggest that you should change the default renderer
 First, uninstall the default renderer `hexo-renderer-marked`
 
 ```
-$ npm uninstall hexo-renderer-marked --save
+npm uninstall hexo-renderer-marked --save
 ```
 
 ### Install new renderer
@@ -13,24 +13,24 @@ $ npm uninstall hexo-renderer-marked --save
 Then, install new renderer `hexo-renderer-markdown-it`
 
 ```
-$ npm install hexo-renderer-markdown-it --save
+npm install hexo-renderer-markdown-it --save
 ```
 
 You can also choose to install renderer plugin
 
 ```
-$ npm install markdown-it-abbr --save
-$ npm install markdown-it-container --save
-$ npm install markdown-it-deflist --save
-$ npm install markdown-it-emoji --save
-$ npm install markdown-it-footnote --save
-$ npm install markdown-it-imsize --save
-$ npm install markdown-it-ins --save
-$ npm install markdown-it-mark --save
-$ npm install markdown-it-regexp --save
-$ npm install markdown-it-sub --save
-$ npm install markdown-it-sup --save
-$ npm install markdown-it-checkbox --save
+npm install markdown-it-abbr --save
+npm install markdown-it-container --save
+npm install markdown-it-deflist --save
+npm install markdown-it-emoji --save
+npm install markdown-it-footnote --save
+npm install markdown-it-imsize --save
+npm install markdown-it-ins --save
+npm install markdown-it-mark --save
+npm install markdown-it-regexp --save
+npm install markdown-it-sub --save
+npm install markdown-it-sup --save
+npm install markdown-it-checkbox --save
 ```
 
 ### Configuration
