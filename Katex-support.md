@@ -3,7 +3,7 @@ If you want to use Katex in your site, please use [@iktakahiro/markdown-it-katex
 First, install @iktakahiro/markdown-it-katex
 
 ```
-$ npm install @iktakahiro/markdown-it-katex
+npm install @iktakahiro/markdown-it-katex
 ```
 
 Edit your site's config.yml
