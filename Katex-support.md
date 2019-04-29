@@ -16,4 +16,4 @@ markdown:
     - '@iktakahiro/markdown-it-katex'
 ```
 
-Katex supported functions, see: https://khan.github.io/KaTeX/docs/supported.html
+Katex supported functions, see: https://katex.org/docs/supported.html
