@@ -26,7 +26,7 @@ comments:
 home_page: home.md # filename under /source/_posts/
 ```
 
-This option specified the contents you want to render in home page (home page is the `url` specified in `_config.yml`)
+This option specified the contents you want to render in home page (home page is the `url` entry specified in root `_config.yml`)
 
 The constraint of this option is that the post **must located in** `source/_post/`
 
