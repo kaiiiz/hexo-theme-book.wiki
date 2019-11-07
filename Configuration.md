@@ -3,13 +3,24 @@ home_page: home.md # filename under /source/_posts/
 menu_page: menu.md # filename under /source/_posts/
 
 favicon_url: favicon.ico
-google_analytics: # UA-XXXXX-Y
+zoom_image: true
+collapse_depth: 2 # collapse depth of sidebar menu
+
+codeblock:
+  # Code Highlight theme
+  # Available values: normal | night | night eighties | night blue | night bright | solarized | solarized dark | galactic
+  highlight_theme: normal
 
 comments:
+  utterances:
+    enable: false
+    user: # your github user name
+    repo: # your github repo name
+    theme: github-light # github-light | github-dark | github-dark-orange | icy-dark | dark-blue | photon-dark
   disqus:
     enable: false
     shortname: # your disqus shortname
-  gittalk:
+  gitalk:
     enable: false
     githubID: # your github id
     repo: # GitHub repository e.g. kaiiiz.github.io
@@ -18,6 +29,8 @@ comments:
     adminUser: # GitHub repository owner and collaborators
     labels: 'gitalk' # GitHub issue labels
     distractionFreeMode: true
+
+google_analytics: # UA-XXXXX-Y
 ```
 
 ## Home page
