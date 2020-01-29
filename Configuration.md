@@ -1,11 +1,10 @@
 ```yml
-home_page: home.md # filename under /source/_posts/
-menu_page: menu.md # filename under /source/_posts/
+home_page: home.md        # filepath under /source/_posts/
+menu_page: menu.md        # filepath under /source/_posts/
+author_img:               # filepath of author image
+favicon_url: favicon.png  # filepath of favicon
 
-favicon_url: favicon.ico
 zoom_image: true
-collapse_depth: 2 # collapse depth of sidebar menu
-
 codeblock:
   # Code Highlight theme
   # Available values: normal | night | night eighties | night blue | night bright | solarized | solarized dark | galactic
@@ -57,4 +56,4 @@ The constraint of this option is that the post **must located in** `source/_post
 
 For instance, if you want to render `source/_post/menu.md` in sidebar menu, you must specified `menu.md` in this option
 
-Here is the example in hexo-theme-book-demo: [/source/_posts/menu.md](https://raw.githubusercontent.com/kaiiiz/hexo-theme-book-demo/master/source/_posts/menu.md)
+Sidebar menu syntax please check [Menu Realtime demo](https://kaiiiz.github.io/hexo-theme-book-demo/demo/menu-realtime/), here is the example in hexo-theme-book-demo: [/source/_posts/menu.md](https://raw.githubusercontent.com/kaiiiz/hexo-theme-book-demo/master/source/_posts/menu.md)
