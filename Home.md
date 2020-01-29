@@ -5,9 +5,9 @@ Welcome to the hexo-theme-book wiki!
 * [Change markdown renderer](https://github.com/kaiiiz/hexo-theme-book/wiki/Change-markdown-renderer)
 * [Katex support](https://github.com/kaiiiz/hexo-theme-book/wiki/Katex-support)
 
-## Configuations
+## Configuation
 
-* [Configurations](https://github.com/kaiiiz/hexo-theme-book/wiki/Configurations)
+* [Configuration](https://github.com/kaiiiz/hexo-theme-book/wiki/Configuration)
 
 ## Post front-matter
 
